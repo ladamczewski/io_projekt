@@ -28,9 +28,9 @@ int main() {
         switch(wyjscie) {
             case 1:
                 if (czyPierwsza(a)) {
-                    cout << a << " jest liczba pierwsza" << endl;
+                    cout << a << " to liczba pierwsza" << endl;
                 } else {
-                    cout << a << " nie jest liczba pierwsza" << endl;
+                    cout << a << "to nie liczba pierwsza" << endl;
                 }
                 break;
             case 0:
